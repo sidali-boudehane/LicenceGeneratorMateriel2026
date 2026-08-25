@@ -1,0 +1,7 @@
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\ClientInfo\ClientInfo\bin\Debug\ClientInfo.exe.config
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\bin\Debug\ClientInfo.exe.config
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\bin\Debug\ClientInfo.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\bin\Debug\ClientInfo.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\obj\Debug\ClientInfo.csprojResolveAssemblyReference.cache
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\obj\Debug\ClientInfo.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\ClientInfo\ClientInfo\obj\Debug\ClientInfo.pdb

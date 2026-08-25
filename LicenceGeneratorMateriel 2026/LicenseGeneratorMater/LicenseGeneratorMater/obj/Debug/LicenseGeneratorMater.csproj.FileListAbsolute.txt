@@ -1,0 +1,11 @@
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.exe.config
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.exe
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.pdb
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\LicenseGeneratorMater\LicenseGeneratorMater\obj\Debug\LicenseGeneratorMater.exe
+C:\Users\sidal\Desktop\projet\LicenceGenerator 2026\LicenseGeneratorMater\LicenseGeneratorMater\obj\Debug\LicenseGeneratorMater.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.exe.config
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\obj\Debug\LicenseGeneratorMater.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\obj\Debug\LicenseGeneratorMater.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\bin\Debug\LicenseGeneratorMater.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\LicenseGeneratorMater\LicenseGeneratorMater\obj\Debug\LicenseGeneratorMater.csprojResolveAssemblyReference.cache
