@@ -57,7 +57,7 @@ namespace TestLicnce
             if (!VerifySignature(
                 data,
                 signature,
-                LicenseKeys.PublicKey))
+                Val.PublicKey))
             {
                 throw new Exception(
                     "La signature de la licence est invalide.");

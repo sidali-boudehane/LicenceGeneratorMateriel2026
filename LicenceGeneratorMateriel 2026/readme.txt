@@ -37,14 +37,14 @@ PublicKey.xml : sera utilisé par l'application cliente.
 
 dans l'application de client :
 ajouter 
-LicenseKeys.cs
+Val.cs
 LicenseValidator.cs
 
 placer LICENSE.lic
 
 changer le nom de produit via app_name dans LicenseValidator
 
-dans LicenseKeys : copier le contenu de PublicKey.xml (generer par LicenseGeneratorMater) dans la variable public const string PublicKey
+dans Val : copier le contenu de PublicKey.xml (generer par LicenseGeneratorMater) dans la variable public const string PublicKey
 fait  la verification dans OnStartup de la calss App.xaml.cs
 
 ps : n'oublier pas
@@ -666,12 +666,12 @@ Ici, pas besoin de `LicenseCore`.
 Ajoute directement :
 
 
-LicenseKeys.cs :
+Val.cs :
 using System;
 
 namespace BourassTravel
 {
-    public static class LicenseKeys
+    public static class Val
     {
         public const string PublicKey =
 @"<RSAKeyValue>
@@ -745,7 +745,7 @@ namespace BourassTravel
             if (!VerifySignature(
                 data,
                 signature,
-                LicenseKeys.PublicKey))
+                Val.PublicKey))
             {
                 throw new Exception(
                     "La signature de la licence est invalide.");
