@@ -11,6 +11,7 @@ namespace TestLicnce
     {
         public LicenseData Validate(string licenseFile)
         {
+            string app_name = "RESERVATION";
             if (!File.Exists(licenseFile))
             {
                 throw new Exception(
@@ -87,7 +88,7 @@ namespace TestLicnce
             // 3. Vérification du produit
             if (!string.Equals(
                 values["PRODUCT"],
-                "BOURASS_TRAVEL",
+                app_name,
                 StringComparison.OrdinalIgnoreCase))
             {
                 throw new Exception(

@@ -12,3 +12,17 @@ C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnc
 C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.csproj.GenerateResource.Cache
 C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.exe
 C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\bin\Debug\TestLicnce.exe.config
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\bin\Debug\TestLicnce.exe
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\bin\Debug\TestLicnce.pdb
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.csprojResolveAssemblyReference.cache
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\MainWindow.g.cs
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\App.g.cs
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce_MarkupCompile.cache
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce_MarkupCompile.lref
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\MainWindow.baml
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.g.resources
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.Properties.Resources.resources
+C:\Users\sidal\Desktop\projet\LicenceGeneratorMateriel2026\LicenceGeneratorMateriel 2026\TestLicnce\TestLicnce\obj\Debug\TestLicnce.csproj.GenerateResource.Cache

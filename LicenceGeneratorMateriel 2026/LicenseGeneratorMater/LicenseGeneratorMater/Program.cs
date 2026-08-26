@@ -94,6 +94,12 @@ namespace LicenseGeneratorMater
             Console.WriteLine();
 
             Console.Write(
+                "Application : ");
+
+            string app_name =
+                Console.ReadLine();
+
+            Console.Write(
                 "Client : ");
 
             string customer =
@@ -158,7 +164,7 @@ namespace LicenseGeneratorMater
                 new StringBuilder();
 
             data.AppendLine(
-                "PRODUCT=BOURASS_TRAVEL");
+                "PRODUCT="+app_name);
 
             data.AppendLine(
                 "CUSTOMER=" + customer);

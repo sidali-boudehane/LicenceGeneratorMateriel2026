@@ -42,6 +42,8 @@ LicenseValidator.cs
 
 placer LICENSE.lic
 
+changer le nom de produit via app_name dans LicenseValidator
+
 dans LicenseKeys : copier le contenu de PublicKey.xml (generer par LicenseGeneratorMater) dans la variable public const string PublicKey
 fait  la verification dans OnStartup de la calss App.xaml.cs
 
@@ -422,6 +424,12 @@ namespace LicenseGenerator
             Console.WriteLine();
 
             Console.Write(
+                "Application : ");
+
+            string app_name =
+                Console.ReadLine();
+				
+            Console.Write(
                 "Client : ");
 
             string customer =
@@ -486,7 +494,7 @@ namespace LicenseGenerator
                 new StringBuilder();
 
             data.AppendLine(
-                "PRODUCT=BOURASS_TRAVEL");
+                "PRODUCT="+app_name);
 
             data.AppendLine(
                 "CUSTOMER=" + customer);
@@ -691,6 +699,7 @@ namespace BourassTravel
     {
         public LicenseData Validate(string licenseFile)
         {
+            string app_name = "RESERVATION";
             if (!File.Exists(licenseFile))
             {
                 throw new Exception(
@@ -767,7 +776,7 @@ namespace BourassTravel
             // 3. Vérification du produit
             if (!string.Equals(
                 values["PRODUCT"],
-                "BOURASS_TRAVEL",
+                app_name,
                 StringComparison.OrdinalIgnoreCase))
             {
                 throw new Exception(
